@@ -40,10 +40,12 @@ These apply before you have read anything:
    mutation sensitivity are four different measurements.
 5. **A fix carries a regression that was seen to fail.** It must fail on the
    faulty version, for the intended reason, and pass after the fix.
-6. **Decide the routine, ask before the irreversible.** Implementation
-   choices inside the task are yours. Ask first for anything irreversible,
-   anything outward-facing, and any change to a shared contract or rule.
-   Approval for one step is not approval for the next.
+6. **Finish the task.** Work to the acceptance criteria and report. Stop
+   only before something you could not undo yourself in five minutes:
+   rewriting shared history, destroying data, reaching a person or the
+   public, or changing production. Pushing to a private repository is not
+   on that list. Anything you would have asked becomes a line in the
+   closing note instead.
 7. **Work in a worktree.** Never commit from a shared checkout, and never
    `git add .`.
 8. **Branch `main`.** Some older repositories still default to `master` and
