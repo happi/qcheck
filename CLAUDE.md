@@ -3,9 +3,12 @@
 <!-- WORKSPACE-RULES:BEGIN -->
 ## Ways of working
 
-The rules for all work in this estate live in `happi/workspace`, in
-`RULES.md` (29 rules) with detail in `docs/`. Clone it when you need the
-full text:
+The rules for all work in this estate are summarised in
+`/opt/gds-ai-cli/guides/WAYS_OF_WORKING.md`, which is present read-only in
+every container on gds08, beside the writing style guide. Read it first.
+
+The full text is `RULES.md` in `happi/workspace`, 29 rules with detail in its
+`docs/`. Clone it when the summary is not enough:
 
 ```
 git clone ssh://happi@git.lan.stenmans.org/volume1/git/workspace.git
